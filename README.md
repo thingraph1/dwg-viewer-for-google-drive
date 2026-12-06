@@ -43,9 +43,7 @@ Install from Google Workspace Marketplace: [CAD Viewer – Google Workspace Mark
 
 ## Powered by x-viewer SDK
 
-CAD Viewer is built on top of the **`@x-viewer/core`** and **`@x-viewer/plugins`** JavaScript SDK — a high-performance WebGL-based 2D and 3D viewer engine for the web.
-
-The 2D DWG/DXF viewer stack is powered by **[cad-viewer](https://github.com/mlightcad/cad-viewer)** (mlightcad), an open-source browser-based DXF/DWG viewer and editor.
+CAD Viewer is built on top of the **`@x-viewer/core`**, **`@x-viewer/plugins`**, and **`@x-viewer/dwg`** JavaScript SDK — a high-performance WebGL-based 2D and 3D viewer engine for the web.
 
 
 ### About @x-viewer/core
@@ -67,18 +65,20 @@ Key capabilities of the SDK:
 ### Install @x-viewer/core
 
 ```bash
-npm install @x-viewer/core @x-viewer/plugins
+npm install @x-viewer/core @x-viewer/plugins @x-viewer/dwg three
 # or
-pnpm add @x-viewer/core @x-viewer/plugins
+pnpm add @x-viewer/core @x-viewer/plugins @x-viewer/dwg three
 ```
 
 ### Quick Start — Viewer2d (DWG/DXF)
 
 ```typescript
 import { Viewer2d } from '@x-viewer/core'
+import { enableDwgSupport } from '@x-viewer/dwg'
 
+enableDwgSupport()
 const viewer = new Viewer2d({ containerId: 'myCanvas' })
-await viewer.setFont(['hztxt.shx', 'simplex.shx'])
+await viewer.setFont(['libs/fonts/hershey-simplex.shx', 'libs/fonts/LiberationSans-Regular.ttf'])
 await viewer.loadModel({ modelId: 'drawing', src: 'path/to/file.dwg' })
 viewer.goToHomeView()
 ```

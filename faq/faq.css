@@ -3,19 +3,20 @@
  * New articles: copy an existing .html, update <title>, meta, JSON-LD, and <main>.
  */
 :root {
+  color-scheme: dark;
   --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  --bg-page: #f5f7fb;
-  --bg-surface: #ffffff;
-  --text-heading: #303133;
-  --text-prose: #333333;
-  --text-muted: #606266;
-  --text-subtle: #6b7280;
-  --border-color: #e5e7eb;
-  --link-color: #315fb6;
-  --link-hover-color: #1a6dff;
-  --logo-accent-1: #1a6dff;
-  --logo-accent-2: #c822ff;
-  --shadow-card: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --bg-page: #090c14;
+  --bg-surface: #131826;
+  --text-heading: #f2f4fa;
+  --text-prose: #d4dbe9;
+  --text-muted: #9aa3b8;
+  --text-subtle: #b4bdd1;
+  --border-color: #232a3b;
+  --link-color: #8fa0ff;
+  --link-hover-color: #b4bfff;
+  --logo-accent-1: #7c8cff;
+  --logo-accent-2: #d39cf5;
+  --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.42);
   --radius-lg: 12px;
   --max-width: 800px;
 }
@@ -219,13 +220,15 @@ a:hover {
 
 .faq-card code {
   font-size: 0.9em;
-  background: #f3f4f6;
+  background: #0c101b;
+  border: 1px solid var(--border-color);
+  color: #d4dbe9;
   padding: 2px 6px;
   border-radius: 4px;
 }
 
 .faq-note {
-  background: #f8fafc;
+  background: rgba(124, 140, 255, 0.08);
   border-left: 3px solid var(--logo-accent-1);
   padding: 14px 16px;
   margin: 20px 0;
@@ -291,7 +294,7 @@ a:hover {
   padding: 14px 16px;
   border: 1px solid var(--border-color);
   border-radius: 8px;
-  background: #fafbfc;
+  background: #10141f;
   color: var(--text-heading);
   font-weight: 500;
   text-decoration: none;
@@ -300,7 +303,7 @@ a:hover {
 
 .faq-article-list a:hover {
   border-color: var(--logo-accent-1);
-  box-shadow: 0 2px 8px rgba(26, 109, 255, 0.08);
+  box-shadow: 0 4px 14px rgba(124, 140, 255, 0.16);
   text-decoration: none;
   color: var(--link-hover-color);
 }
