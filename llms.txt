@@ -1,71 +1,69 @@
-# Thingraph CAD Viewer
+# Thingraph DWG Viewer (2D) & CAD Viewer (3D)
 
-> Thingraph CAD Viewer is a free browser-based application for viewing 2D CAD drawings (DWG, DXF) and 3D models (glTF, GLB, OBJ, FBX, STL, IFC, STP, STEP, IGS, IGES) directly from Google Drive™. No software installation required. It is built on the @x-viewer/core WebGL SDK, which uses Three.js for high-performance client-side rendering.
+> Free browser-based CAD viewers built on `@x-viewer/core`, `@x-viewer/plugins`, and `@x-viewer/dwg` (WebGL / Three.js / LibreDWG WebAssembly). Files are processed 100% client-side in your browser — nothing is uploaded to Thingraph servers.
+>
+> - **DWG Viewer (2D)**: `DWG`, `DXF`
+> - **CAD Viewer (3D)**: `glTF`, `GLB`, `OBJ`, `FBX`, `STL`, `IFC`, `STP`, `STEP`, `IGS`, `IGES`
+> - **CAD Editor (3D)**: Browser 3D scene editing for the same 3D formats
 
 ## Application
 
-- [Home](https://cad.thingraph.site/home): Connect Google Drive™ and open CAD files via "Open with"
-- [Open Local File](https://cad.thingraph.site/open): Upload and view local DWG, DXF, glTF, GLB, OBJ, FBX, STL, IFC, STP, STEP, IGS, IGES files directly in the browser
-- [Example Models](https://cad.thingraph.site/examples): Browse and open example CAD and 3D model files
-- [Install](https://cad.thingraph.site/install): Install CAD Viewer from Google Workspace Marketplace
-- [Support](https://cad.thingraph.site/google/cad-viewer-support): Documentation, FAQ and contact information
-- [FAQ](https://cad.thingraph.site/faq/): Static help articles for SEO — Google Drive workflows, supported formats, troubleshooting
+- [Home](https://cad.thingraph.site/home): Launch local viewers or install integrations for Google Drive™, VS Code, Cursor (Open VSX), Confluence, and Windows
+- [DWG Viewer (Local 2D)](https://cad.thingraph.site/dwg-viewer): Upload and view local DWG and DXF drawings directly in the browser
+- [CAD Viewer (Local 3D)](https://cad.thingraph.site/cad-viewer): Upload and view local 3D CAD models (glTF, GLB, OBJ, FBX, STL, IFC, STP, STEP, IGS, IGES) directly in the browser
+- [CAD Editor (Local 3D)](https://cad.thingraph.site/cad-editor): Upload and edit 3D scenes in the browser
+- [Example Models](https://cad.thingraph.site/examples): Browse and open sample 2D drawings and 3D models
+- [Install Directory](https://cad.thingraph.site/install): Official links for Google Workspace Marketplace, Visual Studio Marketplace, Open VSX, Atlassian Marketplace, and Windows installers
+- [Support](https://cad.thingraph.site/google/cad-viewer-support): Documentation, troubleshooting, and contact information
+- [FAQ](https://cad.thingraph.site/faq/): Static help articles for Google Drive workflows, supported formats, and troubleshooting
 
 ## FAQ (help articles)
 
-- [FAQ index](https://cad.thingraph.site/faq/): Hub for all CAD Viewer and DWG Viewer help articles
+- [FAQ index](https://cad.thingraph.site/faq/): Hub for all DWG Viewer and CAD Viewer help articles
 - [View DWG online without AutoCAD](https://cad.thingraph.site/faq/view-dwg-online-without-autocad.html): Free browser DWG viewer, no AutoCAD install
-- [Install from Google Workspace Marketplace](https://cad.thingraph.site/faq/install-cad-viewer-google-workspace-marketplace.html): Install DWG Viewer, CAD Viewer, or CAD Editor for Open with. Videos: DWG https://youtu.be/98X66wYMSl4 · CAD https://youtu.be/ICwLJsZOPVU
-- [CAD Viewer vs DWG Viewer vs CAD Editor](https://cad.thingraph.site/faq/cad-viewer-vs-dwg-viewer-vs-cad-editor.html): Which Google Drive app to choose
+- [Install from Google Workspace Marketplace](https://cad.thingraph.site/faq/install-cad-viewer-google-workspace-marketplace.html): Install DWG Viewer (2D) or CAD Viewer (3D) for Open with. Videos: DWG https://youtu.be/98X66wYMSl4 · CAD https://youtu.be/ICwLJsZOPVU
+- [CAD Viewer vs DWG Viewer vs CAD Editor](https://cad.thingraph.site/faq/cad-viewer-vs-dwg-viewer-vs-cad-editor.html): Which app to choose (2D DWG/DXF vs 3D viewing vs 3D editing)
 - [Is CAD Viewer safe?](https://cad.thingraph.site/faq/is-cad-viewer-safe-are-files-uploaded-to-servers.html): Client-side rendering, no server upload of CAD files
 - [Open with not showing in Google Drive](https://cad.thingraph.site/faq/open-with-not-showing-in-google-drive.html): Troubleshooting missing Open with menu
-- [How to open a DWG file in Google Drive](https://cad.thingraph.site/faq/how-to-open-dwg-in-google-drive.html): Install app, use Open with, view DWG/DXF in browser without AutoCAD. Video: https://youtu.be/98X66wYMSl4
-- [What file formats does CAD Viewer support?](https://cad.thingraph.site/faq/what-formats-does-cad-viewer-support.html): DWG, DXF, glTF, GLB, OBJ, FBX, STL, IFC, STP, STEP, IGS, IGES. Video: https://youtu.be/ICwLJsZOPVU
-- [DWG Preview for Windows](https://cad.thingraph.site/faq/dwg-preview-for-windows.html): Desktop DWG/DXF viewer for Windows. Download: https://cad.thingraph.site/install/windows · Video: https://youtu.be/fw9PFVR6nvM
-- [CAD Preview for Windows](https://cad.thingraph.site/faq/cad-preview-for-windows.html): Desktop 2D + 3D CAD viewer for Windows. Download: https://cad.thingraph.site/install/windows · Video: https://youtu.be/1AXnvv1UGno
+- [How to open a DWG file in Google Drive](https://cad.thingraph.site/faq/how-to-open-dwg-in-google-drive.html): Install DWG Viewer, use Open with, view DWG/DXF in browser without AutoCAD. Video: https://youtu.be/98X66wYMSl4
+- [What file formats are supported?](https://cad.thingraph.site/faq/what-formats-does-cad-viewer-support.html): 2D DWG/DXF (DWG Viewer) and 3D glTF, GLB, OBJ, FBX, STL, IFC, STEP, IGES (CAD Viewer). Video: https://youtu.be/ICwLJsZOPVU
+- [DWG Preview for Windows](https://cad.thingraph.site/faq/dwg-preview-for-windows.html): Desktop DWG/DXF previewer for Windows. Download: https://cad.thingraph.site/install/windows · Video: https://youtu.be/fw9PFVR6nvM
+- [CAD Preview for Windows](https://cad.thingraph.site/faq/cad-preview-for-windows.html): Desktop 3D CAD previewer for Windows. Download: https://cad.thingraph.site/install/windows · Video: https://youtu.be/1AXnvv1UGno
 
 ## Supported File Formats
 
-- **DWG** — AutoCAD Drawing files (2D CAD)
-- **DXF** — Drawing Exchange Format (2D CAD)
-- **glTF / GLB** — GL Transmission Format, JSON and binary variants (3D)
-- **OBJ** — Wavefront Object (3D)
-- **FBX** — Autodesk Filmbox (3D)
-- **STL** — Stereolithography, used in 3D printing (3D)
-- **IFC** — Industry Foundation Classes (open BIM / building models) (3D)
-- **STP / STEP** — ISO 10303 STEP exchange (3D CAD / neutral CAD)
-- **IGS / IGES** — Initial Graphics Exchange Specification (3D CAD / neutral CAD)
+### DWG Viewer (2D)
+- **DWG** — AutoCAD Drawing files
+- **DXF** — Drawing Exchange Format
 
-## Features
-
-- High-performance WebGL-based 2D rendering for DWG/DXF (Three.js, client-side only, no server)
-- 3D model viewer for glTF, GLB, OBJ, FBX, STL, IFC, STP, STEP, IGS, IGES with orbit/pan/zoom
-- Layer management: show/hide layers in DWG/DXF drawings
-- Layout switching: switch between model space and paper space in multi-layout DWG/DXF
-- Measurement tools: distance, area, angle, coordinates with object snapping (osnap)
-- Markup and annotation: arrows, rectangles, circles, text with undo/redo
-- Screenshot export (PNG)
-- Section plane for 3D models
-- Tree view for browsing model hierarchy
-- Google Drive™ integration: open files via "Open with" without downloading
-- Privacy: files are processed entirely in the browser, never uploaded to any server
+### CAD Viewer & CAD Editor (3D)
+- **glTF / GLB** — GL Transmission Format (JSON and binary)
+- **OBJ** — Wavefront Object
+- **FBX** — Autodesk Filmbox
+- **STL** — Stereolithography
+- **IFC** — Industry Foundation Classes (open BIM)
+- **STP / STEP** — ISO 10303 STEP exchange
+- **IGS / IGES** — Initial Graphics Exchange Specification
 
 ## Technology
 
-CAD Viewer is built on **@x-viewer/core** and **@x-viewer/plugins** — a TypeScript/JavaScript SDK for building CAD and 3D viewer applications in the browser.
+Built on **`@x-viewer/core`**, **`@x-viewer/plugins`**, **`@x-viewer/ui`**, and **`@x-viewer/dwg`** — a TypeScript/JavaScript WebGL SDK powered by Three.js.
 
-- npm: `@x-viewer/core`, `@x-viewer/plugins`
-- Core APIs: `Viewer2d` (DWG/DXF), `Viewer3d` (glTF/OBJ/FBX/STL/IFC/STP/STEP/IGS/IGES)
-- Rendering: WebGL via Three.js
-- Framework: Vue 3
-- SDK examples: https://github.com/thingraph/dwg-viewer-example
+- SDK examples: https://github.com/thingraph1/dwg-viewer-example
 - SDK live demos: https://dwg.thingraph.site/
+- Thingraph website: https://www.thingraph.site/
 
 ## Install
 
-Google Workspace Marketplace: https://workspace.google.com/marketplace/app/dwg_viewer/641533811831
+- Google Workspace Marketplace (DWG Viewer — 2D): https://workspace.google.com/marketplace/app/dwg_viewer/641533811831
+- Google Workspace Marketplace (CAD Viewer — 3D): https://workspace.google.com/marketplace/app/cad_viewer/688654001920
+- Visual Studio Marketplace (DWG Viewer — 2D): https://marketplace.visualstudio.com/items?itemName=thingraph.dwg-viewer
+- Visual Studio Marketplace (CAD Viewer — 3D): https://marketplace.visualstudio.com/items?itemName=thingraph.cad-viewer
+- Open VSX (Cursor / Windsurf / VSCodium): https://open-vsx.org/namespace/thingraph
+- Atlassian Marketplace (Confluence DWG Viewer): https://marketplace.atlassian.com/apps/2890472615
+- Atlassian Marketplace (Confluence CAD Viewer): https://marketplace.atlassian.com/apps/2639007334
 
 ## Contact
 
 - Email: thingraph@outlook.com
-- GitHub: https://github.com/thingraph/dwg-viewer-example
+- GitHub Issues: https://github.com/thingraph1/dwg-viewer-example/issues

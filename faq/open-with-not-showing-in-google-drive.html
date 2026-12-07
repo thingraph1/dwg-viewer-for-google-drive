@@ -49,7 +49,7 @@
             "name": "Does DWG Viewer appear for PDF or Word files?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. DWG Viewer only appears for DWG and DXF files. CAD Viewer appears for supported 2D and 3D CAD extensions. Use the app that matches your file extension."
+              "text": "No. DWG Viewer only appears for 2D DWG and DXF files. CAD Viewer appears for supported 3D CAD model extensions (glTF, GLB, OBJ, FBX, STL, IFC, STEP, IGES). Use the app that matches your file extension."
             }
           }
         ]
@@ -117,12 +117,12 @@
         <h2>Cause 2: Wrong app for file type</h2>
         <p>Each app only appears for extensions it supports:</p>
         <ul>
-          <li><strong>DWG Viewer</strong> — <code>.dwg</code>, <code>.dxf</code> only</li>
-          <li><strong>CAD Viewer</strong> — DWG, DXF, glTF, GLB, OBJ, FBX, STL, IFC, STP, STEP, IGS, IGES</li>
-          <li><strong>CAD Editor</strong> — 3D formats only (no DWG/DXF)</li>
+          <li><strong>DWG Viewer</strong> — 2D CAD only: <code>.dwg</code>, <code>.dxf</code></li>
+          <li><strong>CAD Viewer</strong> — 3D models only: glTF, GLB, OBJ, FBX, STL, IFC, STP, STEP, IGS, IGES</li>
+          <li><strong>CAD Editor</strong> — 3D scene editing only (no DWG/DXF)</li>
         </ul>
         <p>
-          A <code>.pdf</code> or <code>.docx</code> will never show CAD Viewer. A <code>.dwg</code> will not show CAD Editor.
+          A <code>.pdf</code> or <code>.docx</code> will not show either viewer. A <code>.dwg</code> will only show DWG Viewer, not CAD Viewer or CAD Editor.
           See <a href="/faq/cad-viewer-vs-dwg-viewer-vs-cad-editor.html">app comparison</a>.
         </p>
 

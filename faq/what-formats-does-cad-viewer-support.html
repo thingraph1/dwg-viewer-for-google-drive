@@ -30,10 +30,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What file formats does CAD Viewer support?",
+            "name": "What file formats do CAD Viewer and DWG Viewer support?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "CAD Viewer supports 2D CAD formats DWG and DXF, and 3D model formats glTF, GLB, OBJ, FBX, STL, IFC, STP, STEP, IGS, and IGES. Files open from Google Drive via Open with or by local upload in the browser."
+              "text": "DWG Viewer supports 2D CAD formats DWG and DXF. CAD Viewer supports 3D model formats glTF, GLB, OBJ, FBX, STL, IFC, STP, STEP, IGS, and IGES. Files open from Google Drive via Open with or by local upload in the browser."
             }
           },
           {
@@ -101,9 +101,9 @@
         <p class="faq-eyebrow">File formats</p>
         <h1 itemprop="headline">What File Formats Does CAD Viewer Support?</h1>
         <p class="faq-lead" itemprop="description">
-          <strong>Thingraph CAD Viewer for Google Drive™</strong> is a browser-based viewer for both
-          <strong>2D CAD drawings</strong> and <strong>3D models</strong>. Below is the complete list of supported
-          extensions, what each format is used for, and how CAD Viewer compares to DWG Viewer and CAD Editor.
+          Thingraph provides dedicated browser-based viewers for <strong>2D CAD drawings</strong> (<strong>DWG Viewer</strong>)
+          and <strong>3D models</strong> (<strong>CAD Viewer</strong>). Below is the complete list of supported
+          extensions, what each format is used for, and which app opens each format.
         </p>
 
         <h2>Video: CAD Viewer for Google Drive</h2>
@@ -125,9 +125,9 @@
         </figure>
 
         <h2>Supported formats at a glance</h2>
-        <p><strong>2D CAD (engineering drawings):</strong> DWG, DXF</p>
+        <p><strong>DWG Viewer — 2D CAD (engineering drawings):</strong> DWG, DXF</p>
         <p>
-          <strong>3D models:</strong> glTF, GLB, OBJ, FBX, STL, IFC, STP, STEP, IGS, IGES
+          <strong>CAD Viewer — 3D models:</strong> glTF, GLB, OBJ, FBX, STL, IFC, STP, STEP, IGS, IGES
         </p>
         <p>
           All rendering runs in your browser (WebGL). Files from Google Drive are not uploaded to Thingraph servers.
@@ -200,18 +200,17 @@
         </p>
 
         <h2>Which Google Drive app opens which format?</h2>
-        <p>Thingraph offers separate Marketplace apps. Use this table to pick the right one:</p>
+        <p>Thingraph offers separate apps by workflow. Use this summary to pick the right one:</p>
         <ul>
           <li>
-            <strong><a href="/google/dwg-viewer">DWG Viewer</a></strong> — DWG, DXF only (2D CAD).
+            <strong><a href="/google/dwg-viewer">DWG Viewer</a></strong> — 2D CAD only: DWG, DXF.
           </li>
           <li>
-            <strong><a href="/google/cad-viewer">CAD Viewer</a></strong> — DWG, DXF, glTF, GLB, OBJ, FBX, STL, IFC, STP,
-            STEP, IGS, IGES (2D + 3D viewing).
+            <strong><a href="/google/cad-viewer">CAD Viewer</a></strong> — 3D models only: glTF, GLB, OBJ, FBX, STL, IFC, STP,
+            STEP, IGS, IGES.
           </li>
           <li>
-            <strong><a href="/google/cad-editor">CAD Editor</a></strong> — 3D models only (glTF, GLB, OBJ, FBX, STL, IFC,
-            STP, STEP, IGS, IGES) with scene editing. Does not open DWG/DXF.
+            <strong><a href="/cad-editor">CAD Editor</a></strong> — 3D models only (same 3D formats as CAD Viewer) with scene editing. Does not open DWG/DXF.
           </li>
         </ul>
 

@@ -1,130 +1,58 @@
-# CAD Viewer for Google Drive™
+# Thingraph DWG Viewer (2D) & CAD Viewer (3D) for Google Drive™
 
-**CAD Viewer** is a free web application that lets you open and view **2D CAD drawings** (DWG, DXF) and **3D models** (glTF, GLB, OBJ, FBX, STL, IFC, STP, STEP, IGS, IGES) directly from **Google Drive™** in the browser — no software installation required.
+Free browser-based CAD applications for **Google Drive™** and local files — no desktop CAD software required:
 
-Live app: [https://cad.thingraph.site/](https://cad.thingraph.site/)
-Install from Google Workspace Marketplace: [CAD Viewer – Google Workspace Marketplace](https://workspace.google.com/marketplace/app/dwg_viewer/641533811831)
+- **DWG Viewer (2D)**: Open and view `DWG` and `DXF` drawings ([Google Workspace Marketplace](https://workspace.google.com/marketplace/app/dwg_viewer/641533811831) · [Local Viewer](https://cad.thingraph.site/dwg-viewer))
+- **CAD Viewer (3D)**: Open and view 3D CAD models — `glTF`, `GLB`, `OBJ`, `FBX`, `STL`, `IFC`, `STP`, `STEP`, `IGS`, `IGES` ([Google Workspace Marketplace](https://workspace.google.com/marketplace/app/cad_viewer/688654001920) · [Local Viewer](https://cad.thingraph.site/cad-viewer))
+- **CAD Editor (3D)**: Inspect and edit 3D scenes in the browser ([Local Editor](https://cad.thingraph.site/cad-editor))
+
+Live web portal: [https://cad.thingraph.site/](https://cad.thingraph.site/) · Dedicated DWG Viewer site: [https://drive.thingraph.site/](https://drive.thingraph.site/)
 
 ---
 
 ## Supported File Formats
 
-| Format | Description |
-|--------|-------------|
-| **DWG** | AutoCAD Drawing — the most widely used 2D CAD format |
-| **DXF** | Drawing Exchange Format — open CAD interchange format |
-| **glTF** | GL Transmission Format (JSON + external .bin / textures) |
-| **GLB** | Binary glTF — single-file, self-contained 3D model |
-| **OBJ** | Wavefront Object — widely supported 3D mesh format |
-| **FBX** | Autodesk Filmbox — common in animation and game pipelines |
-| **STL** | Stereolithography — used in 3D printing and CAD |
-| **IFC** | Industry Foundation Classes — open BIM / building model interchange |
-| **STP / STEP** | ISO 10303 STEP — neutral CAD / 3D exchange |
-| **IGS / IGES** | Initial Graphics Exchange Specification — neutral CAD / 3D exchange |
+| Product | Formats |
+|---------|---------|
+| **DWG Viewer** | `DWG`, `DXF` (2D CAD drawings) |
+| **CAD Viewer** | `glTF`, `GLB`, `OBJ`, `FBX`, `STL`, `IFC`, `STP`, `STEP`, `IGS`, `IGES` (3D models) |
+| **CAD Editor** | `glTF`, `GLB`, `OBJ`, `FBX`, `STL`, `IFC`, `STP`, `STEP`, `IGS`, `IGES` (3D scene editing) |
 
 ---
 
 ## Features
 
-- **High-performance 2D WebGL rendering** — DWG/DXF files are parsed and rendered entirely in the browser using WebGL (Three.js), no server-side conversion needed
-- **Full 3D model viewer** — glTF, GLB, OBJ, FBX, STL, IFC, STP, STEP, IGS, IGES with orbit, pan, zoom
-- **Layer management** — show/hide DWG/DXF layers, manage layer visibility
-- **Layout switching** — switch between model space and paper space layouts in multi-layout DWG/DXF files
-- **Measurement tools** — distance, area, angle, coordinate measurements with object snapping (osnap)
-- **Markup & annotation** — arrows, rectangles, circles, text annotations with undo/redo
-- **Screenshot** — export high-quality PNG images of the current view
-- **Section plane** — clip 3D models with interactive section planes
-- **Tree view** — browse and select model hierarchy
-- **Skybox & ground shadow** — realistic environment for 3D models
-- **Settings panel** — customize background, rendering quality, and more
-- **Google Drive™ integration** — open files via "Open with" directly from Google Drive™ without downloading
+- **100% client-side WebGL rendering** — files are parsed and rendered entirely in your browser (Three.js + LibreDWG WebAssembly), never uploaded to Thingraph servers
+- **2D CAD tools (DWG Viewer)** — layer management, model/paper space layout switching, distance/area/angle measurement with osnap, markups, and PNG screenshot export
+- **3D model tools (CAD Viewer & CAD Editor)** — orbit/pan/zoom, section planes, model hierarchy tree view, measurement, screenshot export, and lightweight scene editing in CAD Editor
+- **Google Drive™ integration** — right-click a file and choose **Open with** without downloading
 
 ---
 
 ## Powered by x-viewer SDK
 
-CAD Viewer is built on top of the **`@x-viewer/core`**, **`@x-viewer/plugins`**, and **`@x-viewer/dwg`** JavaScript SDK — a high-performance WebGL-based 2D and 3D viewer engine for the web.
+Built on **`@x-viewer/core`**, **`@x-viewer/plugins`**, **`@x-viewer/ui`**, and **`@x-viewer/dwg`**:
 
-
-### About @x-viewer/core
-
-`@x-viewer/core` is a TypeScript/JavaScript SDK for building CAD and 3D model viewer applications in the browser. It provides:
-
-- **`Viewer2d`** — a WebGL-based 2D viewer for DWG and DXF files, built on Three.js
-- **`Viewer3d`** — a WebGL-based 3D viewer for glTF, GLB, OBJ, FBX, STL, IFC, STP, STEP, IGS, IGES, built on Three.js
-
-Key capabilities of the SDK:
-
-- Parse and render DWG/DXF entirely client-side (no backend/server required)
-- Support for AutoCAD entity types: LINE, ARC, CIRCLE, POLYLINE, LWPOLYLINE, SPLINE, HATCH, TEXT, MTEXT, INSERT, DIMENSION, LEADER, MLEADER, ELLIPSE, SOLID, and more
-- Layer control, layout switching, osnap, distance/area/angle measurements
-- Markups, hotpoints, comparison mode, undo/redo
-- Full TypeScript support with comprehensive type definitions
-- Modular plugin architecture via `@x-viewer/plugins`
-
-### Install @x-viewer/core
-
-```bash
-npm install @x-viewer/core @x-viewer/plugins @x-viewer/dwg three
-# or
-pnpm add @x-viewer/core @x-viewer/plugins @x-viewer/dwg three
-```
-
-### Quick Start — Viewer2d (DWG/DXF)
-
-```typescript
-import { Viewer2d } from '@x-viewer/core'
-import { enableDwgSupport } from '@x-viewer/dwg'
-
-enableDwgSupport()
-const viewer = new Viewer2d({ containerId: 'myCanvas' })
-await viewer.setFont(['libs/fonts/hershey-simplex.shx', 'libs/fonts/LiberationSans-Regular.ttf'])
-await viewer.loadModel({ modelId: 'drawing', src: 'path/to/file.dwg' })
-viewer.goToHomeView()
-```
-
-### Quick Start — Viewer3d (glTF/GLB/OBJ/FBX/STL/IFC/STP/STEP/IGS/IGES)
-
-```typescript
-import { Viewer3d } from '@x-viewer/core'
-
-const viewer = new Viewer3d({ containerId: 'myCanvas' })
-await viewer.loadModel({ modelId: 'model', src: 'path/to/model.glb' })
-```
-
-### Related Packages
-
-| Package | Description |
-|---------|-------------|
-| `@x-viewer/core` | Core viewer engine — `Viewer2d` and `Viewer3d` |
-| `@x-viewer/plugins` | Plugin modules: toolbar, measurements, markups, tree view, skybox, section, screenshots, etc. |
-
-### Examples & Demos
-
-- SDK examples repository: [github.com/thingraph/dwg-viewer-example](https://github.com/thingraph/dwg-viewer-example)
+- SDK examples repository: [github.com/thingraph1/dwg-viewer-example](https://github.com/thingraph1/dwg-viewer-example)
 - Live SDK demos: [dwg.thingraph.site](https://dwg.thingraph.site/)
 
 ---
 
-## How to Use CAD Viewer with Google Drive™
+## How to Use with Google Drive™
 
-1. Install **CAD Viewer** from the [Google Workspace Marketplace](https://workspace.google.com/marketplace/app/dwg_viewer/641533811831)
+1. Install **DWG Viewer** (for 2D DWG/DXF) or **CAD Viewer** (for 3D models) from [cad.thingraph.site/install](https://cad.thingraph.site/install)
 2. Open [Google Drive™](https://drive.google.com) in your browser
-3. Right-click a DWG, DXF, glTF, GLB, OBJ, FBX, STL, IFC, STP, STEP, IGS, or IGES file
-4. Choose **Open with → CAD Viewer**
-5. Sign in with Google if prompted — the app only accesses the specific file you open
-6. Use the toolbar to zoom, pan, measure, annotate, or export screenshots
+3. Right-click a supported file and choose **Open with → DWG Viewer** or **CAD Viewer**
+4. Sign in with Google if prompted — the app only accesses the specific file you open
 
-You can also open local files directly at [cad.thingraph.site/open](https://cad.thingraph.site/open) without connecting Google Drive™.
+You can also open local files without connecting Google Drive™ at [cad.thingraph.site/dwg-viewer](https://cad.thingraph.site/dwg-viewer) (2D) or [cad.thingraph.site/cad-viewer](https://cad.thingraph.site/cad-viewer) (3D).
 
 ---
 
 ## Privacy & Data
 
-- The app requests only `drive.file` and `drive.install` OAuth scopes
-- `drive.file` — read access to files you explicitly open via "Open with"
-- `drive.install` — allows the app to appear in the Google Drive™ "Open with" menu
-- File content is processed entirely in your browser — no files are uploaded to our servers
+- Requests only `drive.file` and `drive.install` OAuth scopes
+- File content is processed entirely in your browser — never uploaded to Thingraph servers
 - We do not store, index, or share your files or file metadata
 
 ---
@@ -132,8 +60,8 @@ You can also open local files directly at [cad.thingraph.site/open](https://cad.
 ## Contact
 
 - Email: thingraph@outlook.com
-- GitHub: [github.com/thingraph/dwg-viewer-example](https://github.com/thingraph/dwg-viewer-example)
+- GitHub Issues: [github.com/thingraph1/dwg-viewer-example/issues](https://github.com/thingraph1/dwg-viewer-example/issues)
 
 ---
 
-*Google Drive™ is a trademark of Google LLC. CAD Viewer is not affiliated with or endorsed by Google LLC*
+*Google Drive™ is a trademark of Google LLC. Thingraph is not affiliated with or endorsed by Google LLC.*
