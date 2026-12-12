@@ -25,7 +25,7 @@ Live web portal: [https://cad.thingraph.site/](https://cad.thingraph.site/) · D
 - **100% client-side WebGL rendering** — files are parsed and rendered entirely in your browser (Three.js + LibreDWG WebAssembly), never uploaded to Thingraph servers
 - **2D CAD tools (DWG Viewer)** — layer management, model/paper space layout switching, distance/area/angle measurement with osnap, markups, and PNG screenshot export
 - **3D model tools (CAD Viewer & CAD Editor)** — orbit/pan/zoom, section planes, model hierarchy tree view, measurement, screenshot export, and lightweight scene editing in CAD Editor
-- **Google Drive™ integration** — right-click a file and choose **Open with** without downloading
+- **Google Drive™ integration** — right-click a file and choose **Open with** without a manual download
 
 ---
 
@@ -65,3 +65,9 @@ You can also open local files without connecting Google Drive™ at [cad.thingra
 ---
 
 *Google Drive™ is a trademark of Google LLC. Thingraph is not affiliated with or endorsed by Google LLC.*
+
+## SDK documentation
+
+Built with the **x-viewer SDK**. [Documentation](https://docs.thingraph.site/) · [Format and product matrix](https://docs.thingraph.site/guide/formats) · [SDK examples](https://dwg.thingraph.site/).
+
+**DWG Viewer** opens 2D DWG/DXF drawings; **CAD Viewer** inspects 3D models; **CAD Editor** edits 3D scenes in the web app. SDK examples also demonstrate PDF; this does not add PDF support to the VS Code extensions. Files are parsed and rendered on the device; network requests and telemetry follow each application’s privacy policy.
